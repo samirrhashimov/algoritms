@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Number Reader</title>
+</head>
+<style>
+  .container {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .content {
+    display: flex;
+    width: 100%;
+    height: 40px;
+    justify-content: center;
+    gap: 8px;
+  }
+  
+  .content > input {
+    border: 1px solid #999;
+    border-radius: 8px;
+    padding: 0 15px;
+  }
+  
+  .content > button {
+    border: 1px solid #999;
+    border-radius: 8px;
+    background-color: #368288;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 0 15px;
+    transition: all 0.2s ease;
+  }
+  
+  .resultArea {
+    margin: 20px 0;
+  }
+  .resultP {
+    font-size: 14px;
+    color: #555;
+    text-transform: uppercase;
+    display: inline;
+  }
+  
+  #result {
+    display: inline;
+  }
+</style>
+<body>
+  <div class="container">
+  <div class="content">
+    <button class="submitBtn" onclick="getNumber()">Generate</button>
+  </div>
+  <div class="resultArea">
+  <p class="resultP">Result: </p>
+  <p id="result"></p>
+  </div>
+  </div>
+  
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Password Saver</title>
+  <style>
+    html, body {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+    
+    .container {
+      max-width: 90%;
+      justify-content: center;
+      margin: 0 auto;
+    }
+    
+    .menu {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      display: none;
+      margin-bottom: 20px;
+      position: relative;
+      padding-top: 70px;
+    }
+    
+    .input {
+      width: 100%;
+      padding: 15px 20px;
+      border-radius: 8px;
+      border: 1.5px solid #999;
+      box-sizing: border-box;
+    }
+    
+    .closeMenuBtn {
+      display: none;
+    }
+    
+    .addPasswordBtn {
+      border: 1px solid #999;
+      border-radius: 8px;
+      background-color: #368288;
+      color: #ffffff;
+      font-weight: bold;
+      padding: 10px 20px;
+      width: 100%;
+    }
+    
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 30px;
+      width: 90%;
+      padding: 20px 0 20px 0;
+      background-color: #ffffff;
+      position: fixed;
+      z-index: 999;
+    }
+    
+    .navbar > p {
+      font-weight: bold;
+      padding: 0;
+      margin: 0;
+    }
+    
+    .navbar > button {
+      border: 1px solid #999;
+      border-radius: 8px;
+      background-color: #368288;
+      color: #ffffff;
+      font-weight: bold;
+      padding: 10px 20px;
+    }
+    
+    .passwordList {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      gap: 10px;
+      padding-top: 70px;
+    }
+    
+    .data {
+      background-color: #efefef;
+      border-radius: 8px;
+      border: 1px solid #999;
+      padding: 15px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    
+    .dataTitle {
+      margin: 0;
+      padding: 0;
+      font-weight: bold;
+    }
+    
+    .dataContent {
+      margin: 0;
+      padding: 0;
+    }
+    
+    .dataContent span {
+      color: #999;
+      margin-left: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="content">
+      <!-- Navbar -->
+      <div class="navbar">
+        <p>Passwords:</p>
+        <button onclick="openMenu()" class="openMenuBtn">+ Add Password</button>
+        <button onclick="closeMenu()" class="closeMenuBtn">x</button>
+      </div>
+      
+      <!-- Menu -->
+      <div class="menu">
+      <input type="text" id="passwordName" class="input" placeholder="Enter Name">
+      <input type="text" id="password" class="input" placeholder="Enter Password">
+      <button onclick="addPassword()" class="addPasswordBtn">+ Add Password</button>
+      </div>
+    
+      <!-- Password List -->
+      <div class="passwordList">
+        <div class="data">
+          <p class="dataTitle">passwordName</p>
+          <p class="dataContent">password<span>(Show)</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+<script src="./script.js"></script>
+</body>
+</html>
